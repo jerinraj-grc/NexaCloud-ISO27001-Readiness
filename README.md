@@ -36,4 +36,4 @@ NexaCloud Logistics Solutions LLC is a **fictional** Dubai B2B cloud logistics S
 - The SoA is a starter subset; a full ISO/IEC 27001 SoA must evaluate all 93 Annex A controls (including `A.8.32` Change Management, which is flagged for the next version).
 - The same author prepared and checked the deliverables, so the internal audit is not independent under Clause 9.2.
 
-**Author:** Jerin Raj T · [LinkedIn](https://linkedin.com)
+**Author:** Jerin Raj T · [LinkedIn](https://www.linkedin.com/in/jerin-raj-grc/)
